@@ -1,116 +1,122 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Jogos Escolares</title>
+        <title>Jogos Escolares</title>
 
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-</head>
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
 
-<body class="bg-white text-dark">
+    <body class="bg-white text-dark d-flex flex-column min-vh-100">
 
+        <!-- Menu de navegação -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
 
-    <!-- Menu de navegação -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
 
-        <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html">
+                    CENTRAL DE JOGOS
+                </a>
 
-            <a class="navbar-brand fw-bold" href="index.html">
-                CENTRAL DE JOGOS
-            </a>
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false"
+                    aria-label="Abrir menu">
 
-            <button class="navbar-toggler" type="button"
-                data-bs-toggle="collapse" data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
 
-                <span class="navbar-toggler-icon"></span>
+                </button>
 
-            </button>
+                <div class="collapse navbar-collapse" id="menu">
 
-            <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
 
-                <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Início</a>
+                        </li>
 
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html">Início</a>
-                    </li>
+                        <li class="nav-item">
+                            <a class="nav-link"
+                                href="competicoes.html">Competições</a>
+                        </li>
 
-                    <li class="nav-item">
-                        <a class="nav-link" href="competicoes.html">Competições</a>
-                    </li>
+                        <li class="nav-item">
+                            <a class="nav-link active"
+                                href="jogosescolares.html">Jogos Escolares</a>
+                        </li>
 
-                    <li class="nav-item">
-                        <a class="nav-link active" href="jogosescolares.html">Jogos Escolares</a>
-                    </li>
+                    </ul>
 
-                </ul>
+                </div>
 
             </div>
 
-        </div>
+        </nav>
 
-    </nav>
+        <!-- Apresentação -->
+        <section class="py-5 text-center bg-white">
 
+            <div class="container">
 
-    <!-- Apresentação -->
-    <section class="py-5 text-center bg-light">
+                <h1 class="fw-bold text-primary">
+                    Jogos Escolares
+                </h1>
 
-        <div class="container">
+                <p class="mt-3 text-muted">
+                    Competições, integração e espírito esportivo entre
+                    estudantes.
+                </p>
 
-            <h1 class="fw-bold text-primary">
-                Jogos Escolares
-            </h1>
+            </div>
 
-            <p class="mt-3 text-muted">
-                Competições, integração e espírito esportivo entre estudantes.
-            </p>
+        </section>
 
-        </div>
+        <!-- Modalidades em destaque -->
+        <section class="py-5 bg-light flex-grow-1">
 
-    </section>
+            <div class="container">
 
+                <h2 class="text-center mb-4 fw-bold text-primary">
+                    Modalidades em destaque
+                </h2>
 
-    <!-- Modalidades em destaque -->
-    <section class="py-5 bg-light">
+                <div class="row g-4">
 
-        <div class="container">
+                    <div class="col-md-6 col-lg-4 mx-auto">
 
-            <h2 class="text-center mb-4 fw-bold text-primary">
-                Modalidades em destaque
-            </h2>
+                        <div class="card shadow rounded-3 h-100 border-0">
 
-            <div class="row g-4">
+                            <img src="img/Jogosescolares.png"
+                                class="card-img-top"
+                                alt="Competição de futsal">
 
-                <div class="col-md-6 col-lg-4 mx-auto">
+                            <div class="card-body text-center">
 
-                    <div class="card shadow rounded-3 h-100 border-0">
+                                <h5 class="card-title fw-bold text-primary">
+                                    Futsal
+                                </h5>
 
-                        <img src="img/Jogosescolares.png"
-                            class="card-img-top"
-                            alt="Competição de futsal">
+                                <p class="card-text text-muted">
+                                    Conheça as equipes, acompanhe os jogos e
+                                    participe
+                                    das competições escolares de futsal.
+                                </p>
 
-                        <div class="card-body text-center">
+                                <button type="button" class="btn btn-primary"
+                                    data-bs-toggle="offcanvas"
+                                    data-bs-target="#detalhesFutsal"
+                                    aria-controls="detalhesFutsal">
 
-                            <h5 class="card-title fw-bold text-primary">
-                                Futsal
-                            </h5>
+                                    Ver detalhes
 
-                            <p class="card-text text-muted">
-                                Conheça as equipes, acompanhe os jogos e participe
-                                das competições escolares de futsal.
-                            </p>
+                                </button>
 
-                            <button type="button" class="btn btn-primary"
-                                data-bs-toggle="offcanvas"
-                                data-bs-target="#detalhesFutsal"
-                                aria-controls="detalhesFutsal">
-
-                                Ver detalhes
-
-                            </button>
+                            </div>
 
                         </div>
 
@@ -120,79 +126,87 @@
 
             </div>
 
-        </div>
+        </section>
 
-    </section>
+        <!-- Painel lateral de Futsal -->
+        <div class="offcanvas offcanvas-end"
+            tabindex="-1"
+            id="detalhesFutsal"
+            aria-labelledby="tituloFutsal">
 
+            <div class="offcanvas-header">
 
-    <!-- Painel lateral de Futsal -->
-    <div class="offcanvas offcanvas-end"
-        tabindex="-1"
-        id="detalhesFutsal"
-        aria-labelledby="tituloFutsal">
+                <h5 class="offcanvas-title fw-bold text-primary"
+                    id="tituloFutsal">
 
-        <div class="offcanvas-header">
+                    Futsal
 
-            <h5 class="offcanvas-title fw-bold text-primary"
-                id="tituloFutsal">
+                </h5>
 
-                Futsal
+                <button type="button" class="btn-close"
+                    data-bs-dismiss="offcanvas"
+                    aria-label="Fechar">
 
-            </h5>
+                </button>
 
-            <button type="button" class="btn-close"
-                data-bs-dismiss="offcanvas"
-                aria-label="Fechar">
+            </div>
 
-            </button>
+            <div class="offcanvas-body">
 
-        </div>
+                <h5 class="fw-bold text-primary">
+                    Sobre o Futsal
+                </h5>
 
-        <div class="offcanvas-body">
+                <p>
+                    Modalidade esportiva coletiva disputada entre
+                    duas equipes de cinco jogadores.
+                </p>
 
-            <h6 class="fw-bold">
-                Sobre o Futsal
-            </h6>
+                <hr>
 
-            <p>
-                O futsal é uma modalidade esportiva coletiva
-                disputada entre duas equipes, que buscam marcar
-                gols utilizando os pés.
-            </p>
+                <h5 class="fw-bold text-primary">
+                    Informações
+                </h5>
 
-            <hr>
+                <ul class="list-group">
 
-            <h6 class="fw-bold">
-                Jogos Escolares
-            </h6>
+                    <li class="list-group-item">
+                        <strong>Inscrições:</strong> A definir
+                    </li>
 
-            <p>
-                Acompanhe as informações sobre as equipes,
-                as partidas e as atividades relacionadas
-                às competições escolares de futsal.
-            </p>
+                    <li class="list-group-item">
+                        <strong>Jogadores por equipe em quadra:</strong> 5
+                    </li>
 
-        </div>
+                    <li class="list-group-item">
+                        <strong>Local:</strong> A definir
+                    </li>
 
-    </div>
+                    <li class="list-group-item">
+                        <strong>Data:</strong> A definir
+                    </li>
 
+                </ul>
 
-    <!-- Rodapé -->
-    <footer class="bg-primary text-white text-center py-3">
-
-        <div class="container">
-
-            <p class="mb-0">
-                Central de Jogos — Esporte, integração e participação.
-            </p>
+            </div>
 
         </div>
 
-    </footer>
+        <!-- Rodapé -->
+        <footer class="bg-primary text-white text-center py-3 mt-auto">
 
+            <div class="container">
 
-    <script src="js/bootstrap.bundle.min.js"></script>
+                <p class="mb-0">
+                    Central de Jogos — Esporte, integração e participação.
+                </p>
 
-</body>
+            </div>
+
+        </footer>
+
+        <script src="js/bootstrap.bundle.min.js"></script>
+
+    </body>
 
 </html>

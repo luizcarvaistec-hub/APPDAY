@@ -1,111 +1,143 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Início</title>
+        <title>Início</title>
 
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-</head>
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
 
-<body class="bg-white text-dark">
+    <body class="bg-white text-dark d-flex flex-column min-vh-100">
 
-    <!-- Menu de navegação -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <!-- Menu de navegação -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
 
-        <div class="container">
+            <div class="container">
 
-            <a class="navbar-brand" href="index.html">
-                CENTRAL DE JOGOS
-            </a>
+                <a class="navbar-brand" href="index.html">
+                    CENTRAL DE JOGOS
+                </a>
 
-            <button class="navbar-toggler" type="button"
-                data-bs-toggle="collapse" data-bs-target="#menu">
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false"
+                    aria-label="Abrir menu">
 
-                <span class="navbar-toggler-icon"></span>
+                    <span class="navbar-toggler-icon"></span>
 
-            </button>
+                </button>
 
-            <div class="collapse navbar-collapse" id="menu">
+                <div class="collapse navbar-collapse" id="menu">
 
-                <ul class="navbar-nav ms-auto">
+                    <ul class="navbar-nav ms-auto">
 
-                    <li class="nav-item">
-                        <a class="nav-link active" href="index.html">Início</a>
-                    </li>
+                        <li class="nav-item">
+                            <a class="nav-link active"
+                                href="index.html">Início</a>
+                        </li>
 
-                    <li class="nav-item">
-                        <a class="nav-link" href="competicoes.html">Competições</a>
-                    </li>
+                        <li class="nav-item">
+                            <a class="nav-link"
+                                href="competicoes.html">Competições</a>
+                        </li>
 
-                    <li class="nav-item">
-                        <a class="nav-link" href="jogosescolares.html">Jogos Escolares</a>
-                    </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="jogosescolares.html">Jogos
+                                Escolares</a>
+                        </li>
 
-                </ul>
+                    </ul>
+
+                </div>
 
             </div>
 
-        </div>
+        </nav>
 
-    </nav>
+        <!-- Apresentação inicial -->
+        <section id="inicio" class="py-5 text-center bg-white">
 
+            <div class="container">
 
-    <!-- Apresentação inicial -->
-    <section id="inicio" class="py-5 text-center bg-white">
+                <h1 class="display-4 fw-bold text-primary">
+                    Vem competir com a gente!
+                </h1>
 
-        <div class="container">
+                <p class="lead mt-3 text-muted">
+                    Um espaço dedicado ao esporte, à integração
+                    e ao espírito esportivo.<br>
+                    Conheça modalidades esportivas, acompanhe campeonatos
+                    e fique por dentro dos jogos escolares.
+                </p>
 
-            <h1 class="display-4 fw-bold text-primary">
-                Vem competir com a gente!
-            </h1>
+            </div>
 
-            <p class="lead mt-3 text-muted">
-                Um espaço dedicado ao esporte, à integração
-                e ao espírito esportivo.<br>
-                Conheça modalidades esportivas, acompanhe campeonatos
-                e fique por dentro dos jogos escolares.
-            </p>
+        </section>
 
-        </div>
+        <!-- Cards de destaque -->
+        <section class="py-5 bg-light flex-grow-1">
 
-    </section>
+            <div class="container">
 
+                <h2 class="text-center mb-4 fw-bold text-primary">
+                    Conheça a Central de Jogos
+                </h2>
 
-    <!-- Cards de destaque -->
-    <section class="py-5 bg-light">
+                <div class="row g-4 justify-content-center">
 
-        <div class="container">
+                    <!-- Card Competições -->
+                    <div class="col-md-6 col-lg-4">
 
-            <h2 class="text-center mb-4 fw-bold text-primary">
-                Conheça a Central de Jogos
-            </h2>
+                        <div class="card shadow rounded-3 h-100 border-0">
 
-            <div class="row g-4 justify-content-center">
+                            <img src="img/fundo-competicoes.png"
+                                class="card-img-top"
+                                alt="Competições esportivas">
 
+                            <div class="card-body text-center">
 
-                <!-- Card Competições -->
-                <div class="col-md-6 col-lg-4">
+                                <h5 class="card-title fw-bold text-primary">
+                                    Competições
+                                </h5>
 
-                    <div class="card shadow rounded-3 h-100 border-0">
+                                <p class="card-text text-muted">
+                                    Acompanhe os campeonatos, convide seus
+                                    amigos
+                                    e descubra como participar.
+                                </p>
 
-                        <img src="img/fundo-competicoes.png"
-                            class="card-img-top"
-                            alt="Competições esportivas">
+                            </div>
 
-                        <div class="card-body text-center">
+                        </div>
 
-                            <h5 class="card-title fw-bold text-primary">
-                                Competições
-                            </h5>
+                    </div>
 
-                            <p class="card-text text-muted">
-                                Acompanhe os campeonatos, convide seus amigos
-                                e descubra como participar.
-                            </p>
+                    <!-- Card Jogos Escolares -->
+                    <div class="col-md-6 col-lg-4">
+
+                        <div class="card shadow rounded-3 h-100 border-0">
+
+                            <img src="img/Jogosescolares.png"
+                                class="card-img-top"
+                                alt="Jogos escolares">
+
+                            <div class="card-body text-center">
+
+                                <h5 class="card-title fw-bold text-primary">
+                                    Jogos Escolares
+                                </h5>
+
+                                <p class="card-text text-muted">
+                                    Conheça as modalidades esportivas, acompanhe
+                                    as atividades e participe das competições
+                                    entre estudantes.
+                                </p>
+
+                            </div>
 
                         </div>
 
@@ -113,80 +145,65 @@
 
                 </div>
 
+            </div>
 
-                <!-- Card Jogos Escolares -->
-                <div class="col-md-6 col-lg-4">
+        </section>
+        <!-- Avisos -->
+        <section class="py-4 bg-white">
 
-                    <div class="card shadow rounded-3 h-100 border-0">
+            <div class="container">
 
-                        <img src="img/Jogosescolares.png"
-                            class="card-img-top"
-                            alt="Jogos escolares">
+                <h2 class="text-center mb-4 fw-bold text-primary">
+                    Avisos e novidades
+                </h2>
 
-                        <div class="card-body text-center">
+                <div class="alert alert-info text-center">
 
-                            <h5 class="card-title fw-bold text-primary">
-                                Jogos Escolares
-                            </h5>
-
-                            <p class="card-text text-muted">
-                                Conheça as modalidades esportivas, acompanhe
-                                as atividades e participe das competições
-                                entre estudantes.
-                            </p>
-
-                        </div>
-
-                    </div>
+                    <strong>Fique atento!</strong>
+                    Em breve, novas informações sobre campeonatos
+                    e jogos escolares serão divulgadas.
 
                 </div>
 
+            </div>
+
+        </section>
+        <!-- Sobre a plataforma -->
+        <section class="py-5 bg-white">
+
+            <div class="container text-center">
+
+                <h2 class="mb-4 fw-bold text-primary">
+                    Sobre a Central de Jogos
+                </h2>
+
+                <p class="text-muted">
+                    A Central de Jogos foi criada para reunir informações
+                    sobre competições e atividades esportivas em um só lugar.
+                    Nosso objetivo é incentivar a participação dos estudantes
+                    no esporte, promovendo a integração, a diversão
+                    e o espírito esportivo.
+                </p>
 
             </div>
 
-        </div>
+        </section>
 
-    </section>
+        <!-- Rodapé -->
+        <footer class="bg-primary text-white text-center py-3">
 
+            <div class="container">
 
-    <!-- Sobre a plataforma -->
-    <section class="py-5 bg-white">
+                <p class="mb-0">
+                    Central de Jogos — Esporte, integração e participação.
+                </p>
 
-        <div class="container text-center">
+            </div>
 
-            <h2 class="mb-4 fw-bold text-primary">
-                Sobre a Central de Jogos
-            </h2>
+        </footer>
 
-            <p class="text-muted">
-                A Central de Jogos foi criada para reunir informações
-                sobre competições e atividades esportivas em um só lugar.
-                Nosso objetivo é incentivar a participação dos estudantes
-                no esporte, promovendo a integração, a diversão
-                e o espírito esportivo.
-            </p>
+        <script src="js/bootstrap.bundle.min.js"></script>
 
-        </div>
-
-    </section>
-
-
-    <!-- Rodapé -->
-    <footer class="bg-primary text-white text-center py-3">
-
-        <div class="container">
-
-            <p class="mb-0">
-                Central de Jogos — Esporte, integração e participação.
-            </p>
-
-        </div>
-
-    </footer>
-
-
-    <script src="js/bootstrap.bundle.min.js"></script>
-
-</body>
+    </body>
 
 </html>
